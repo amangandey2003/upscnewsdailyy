@@ -1,19 +1,19 @@
 {
-  "date": "29 November 2026",
-  "date_short": "Nov 29",
-  "updated_at": "2026-11-29T13:18:31.961003+05:30",
+  "date": "30 November 2026",
+  "date_short": "Nov 30",
+  "updated_at": "2026-11-30T14:19:39.094003+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Delimitation Bill: Stalin firm on party\u2019s stand as Congress leaders approach DMK",
-    "Bengaluru Police inspect 1,154 spas and massage parlours; 91 notices issued, 11 violations detected",
-    "Delimitation Bill Live: Stalin rejects Rahul\u2019s overture as INDIA bloc delegation heads to Chennai; Shiv Sena UBT MPs to discuss Bill in Delhi",
-    "Oocyte racket: Two senior Oasis Fertility executives held, \u20b9487 crore transactions under scanner",
-    "NIMHANS to host first international conference on suicide prevention",
-    "Keralam govt. issues order reconstituting endosulfan cell",
-    "Over 80% of U.P. supports BJP; remaining 20% free to back Congress, SP: Yogi Adityanath",
-    "For the first time, two women cadets top their streams at NDA",
-    "CAG signs 249 audit reports in 2025-26; recoveries at \u20b94,251 crore",
-    "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes"
+    "Union Minister Shobha Karandlaje seeks to allay fears on delimitation, women\u2019s reservation",
+    "Special Parliamentary session on Delimitation LIVE: Lok Sabha debates Delimitation-related Bills ",
+    "Arunachal publishes draft electoral rolls with 7.04 lakh voters",
+    "Congress-DMK ties: a saga of love-hate relationship",
+    "Delimitation Bill 2026: Who\u2019s backing the Bill and who isn\u2019t?",
+    "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
+    "Delimitation Bills: Keralam Congress MP Sudhakaran discharged from Dubai hospital, to reach Delhi",
+    "Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party",
+    "There should not be reduction in seats for Odisha in delimitation exercise: Naveen Patnaik",
+    "Bombay High Court defers verdict on Skoda Auto Volkswagen India\u2019s $1.4 billion customs duty dispute to December 14"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
