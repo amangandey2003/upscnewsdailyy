@@ -1,19 +1,19 @@
 {
-  "date": "01 December 2026",
-  "date_short": "Dec 01",
-  "updated_at": "2026-12-01T21:54:15.681811+05:30",
+  "date": "03 December 2026",
+  "date_short": "Dec 03",
+  "updated_at": "2026-12-03T03:20:59.576819+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Congress will not return to power in 2029 or 2034: Amit Shah",
-    "Rise in vegetable prices linked to production uncertainty in Chittoor",
-    "Karnataka High Court rejects plea for demolishing old taluk office building in Udupi",
-    "CIAL plans to develop IT Park, GCC",
-    "Electors likely to stay on ASDD list as only 520 fresh enumeration forms submitted",
-    "Forest dept. postpones mission to tranquillize tusker Chakkakompan",
-    "Flights diverted and delayed, hundreds of passengers stranded at Nagpur airport",
-    "Special Parliament session on delimitation LIVE: Delimitation, Women's Quota and Union Territories Bills passed in Lok Sabha; House adjourned till December 3",
-    "Beyond heritage and monuments: Badami\u2019s rocks draw adventure seekers from India, abroad",
-    "Muslim Youth League suspends Malappuram district secretary"
+    "Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills",
+    "Special Parliament session on delimitation highlights: Rajya Sabha adjourned after late-night debate; PM appeals for unanimity on Bills",
+    "Two more AAP MLAs quit, switch to BJP ahead of 2027 Punjab polls",
+    "CBI registers case against man allegedly posing as PMO functionary",
+    "Dutch Ambassador walks cotton fields with tribal women farmers in Parvathipuram Manyam",
+    "Cultural traditions of indigenous communities provide livelihoods as well as identity: Ranjana Chopra, Secretary, Ministry of Tribal Affairs",
+    "President Murmu relieves L. Murugan of MoS duties after resignation",
+    "Forest guard dies of cardiac arrest in Vellore",
+    "CM Vijay to visit Tiruvannamalai district on December 4",
+    "Educational society to hold series ofevents to mark its 125th anniversary"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
