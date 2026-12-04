@@ -1,19 +1,19 @@
 {
-  "date": "03 December 2026",
-  "date_short": "Dec 03",
-  "updated_at": "2026-12-03T03:20:59.576819+05:30",
+  "date": "04 December 2026",
+  "date_short": "Dec 04",
+  "updated_at": "2026-12-04T06:49:04.487088+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills",
-    "Special Parliament session on delimitation highlights: Rajya Sabha adjourned after late-night debate; PM appeals for unanimity on Bills",
-    "Two more AAP MLAs quit, switch to BJP ahead of 2027 Punjab polls",
-    "CBI registers case against man allegedly posing as PMO functionary",
-    "Dutch Ambassador walks cotton fields with tribal women farmers in Parvathipuram Manyam",
-    "Cultural traditions of indigenous communities provide livelihoods as well as identity: Ranjana Chopra, Secretary, Ministry of Tribal Affairs",
-    "President Murmu relieves L. Murugan of MoS duties after resignation",
-    "Forest guard dies of cardiac arrest in Vellore",
-    "CM Vijay to visit Tiruvannamalai district on December 4",
-    "Educational society to hold series ofevents to mark its 125th anniversary"
+    "Assam panel recommends shoot-at-sight orders along Bangladesh border to check infiltration",
+    "Uttar Pradesh hikes sugarcane prices; early variety to fetch \u20b9450 per quintal",
+    "Delimitation Bills: Farooq Abdullah calls MP Engineer Rashid a \u2018BJP agent spying on Kashmiris\u2019",
+    "UPPSC exam protests: Rahul Gandhi backs students\u2019 demand, accuses BJP of attacking reservations",
+    "UPPSC moves Allahabad High Court against orders quashing APO, PCS prelims results",
+    "Bengal LoP pick: Speaker meets both factions of Trinamool Congress",
+    "Actor Prosenjit Chatterjee\u00a0appears at\u00a0Kolkata\u2019s ED office in connection with \u2018fraud\u2019 case",
+    "Powai Police arrest man linked to over 28 cyber fraud complaints involving \u20b913 lakh across India",
+    "Bangladesh urges India to begin talks on Ganga Water Treaty",
+    "No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
