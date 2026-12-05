@@ -1,19 +1,19 @@
 {
-  "date": "04 December 2026",
-  "date_short": "Dec 04",
-  "updated_at": "2026-12-04T06:49:04.487088+05:30",
+  "date": "05 December 2026",
+  "date_short": "Dec 05",
+  "updated_at": "2026-12-05T13:42:26.661245+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Assam panel recommends shoot-at-sight orders along Bangladesh border to check infiltration",
-    "Uttar Pradesh hikes sugarcane prices; early variety to fetch \u20b9450 per quintal",
-    "Delimitation Bills: Farooq Abdullah calls MP Engineer Rashid a \u2018BJP agent spying on Kashmiris\u2019",
-    "UPPSC exam protests: Rahul Gandhi backs students\u2019 demand, accuses BJP of attacking reservations",
-    "UPPSC moves Allahabad High Court against orders quashing APO, PCS prelims results",
-    "Bengal LoP pick: Speaker meets both factions of Trinamool Congress",
-    "Actor Prosenjit Chatterjee\u00a0appears at\u00a0Kolkata\u2019s ED office in connection with \u2018fraud\u2019 case",
-    "Powai Police arrest man linked to over 28 cyber fraud complaints involving \u20b913 lakh across India",
-    "Bangladesh urges India to begin talks on Ganga Water Treaty",
-    "No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats"
+    "Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya",
+    "Vintage car rally in Hyderabad on December 5, vehicles display at HMDA Grounds until 9 p.m.",
+    "Will future disqualification nullify the Delimitation\u00a0Bill? | Explained",
+    "Prime Minister\u2019s visit to Thirupparankundram is politically motivated, alleges CPI(M)",
+    "Man-eating tiger escapes from rescue centre at Vandalur zoo",
+    "Examine OU PS CCTV footage to ascertain custodial torture allegations: Telangana HC to Hyderabad Police",
+    "Odisha liquor tragedy toll mounts to 37 as five more die in two hospitals",
+    "High alert in Keralam\u2019s Alappuzha as 11-year-old dies of suspected amoebic meningoencephalitis",
+    "Case against Keralam YouTuber \u2018Shaji Pappan\u2019: Home Minister Chennithala vows strict action after wife escalates complaint",
+    "FDA suspends licences of five eateries, including two Mumbai restaurants linked to Malaika Arora, Karan Johar"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
