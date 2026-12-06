@@ -1,19 +1,19 @@
 {
-  "date": "05 December 2026",
-  "date_short": "Dec 05",
-  "updated_at": "2026-12-05T13:42:26.661245+05:30",
+  "date": "06 December 2026",
+  "date_short": "Dec 06",
+  "updated_at": "2026-12-06T13:27:36.325791+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya",
-    "Vintage car rally in Hyderabad on December 5, vehicles display at HMDA Grounds until 9 p.m.",
-    "Will future disqualification nullify the Delimitation\u00a0Bill? | Explained",
-    "Prime Minister\u2019s visit to Thirupparankundram is politically motivated, alleges CPI(M)",
-    "Man-eating tiger escapes from rescue centre at Vandalur zoo",
-    "Examine OU PS CCTV footage to ascertain custodial torture allegations: Telangana HC to Hyderabad Police",
-    "Odisha liquor tragedy toll mounts to 37 as five more die in two hospitals",
-    "High alert in Keralam\u2019s Alappuzha as 11-year-old dies of suspected amoebic meningoencephalitis",
-    "Case against Keralam YouTuber \u2018Shaji Pappan\u2019: Home Minister Chennithala vows strict action after wife escalates complaint",
-    "FDA suspends licences of five eateries, including two Mumbai restaurants linked to Malaika Arora, Karan Johar"
+    "Centre must provide affordable working capital to small businesses: Congress",
+    "Shraddha Walkar murder case: Delhi court accepts Tihar Jail report on Aaftab Poonawala's security",
+    "Fire guts Fort Kochi restaurant, employees escape unhurt",
+    "Opposition slams short Winter Session, says Parliament being made increasingly \u2018irrelevant\u2019",
+    "NCP (SP) not invited for press meet, but count me in Opposition: Rohit Pawar to MVA allies",
+    "Escaped tiger spotted within Vandalur zoo\u2019s rehabilitation centre premises: Forest Minister",
+    "Tiger escapes from rescue centre on Chennai suburbs; massive search launched",
+    "Much of conflict now taking place in gray zone beyond threshold of open war: Air Chief Marshal",
+    "Watch: Pidari Ekaveeri: a fierce Goddess, a captivating smile, and Raja Raja\u2019s mother-in-law\u2019s grant",
+    "Watch: Saraswati without a veena: Early South Indian temple art offers a different vision of the Goddess"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
