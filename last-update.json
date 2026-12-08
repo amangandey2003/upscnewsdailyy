@@ -1,19 +1,19 @@
 {
-  "date": "07 December 2026",
-  "date_short": "Dec 07",
-  "updated_at": "2026-12-07T14:14:38.648841+05:30",
+  "date": "08 December 2026",
+  "date_short": "Dec 08",
+  "updated_at": "2026-12-08T16:36:22.794906+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Telangana Govt to identify additional drought-hit mandals",
-    "Keralam govt eyes leveraging University Township Project announced in Union Budget",
-    "Centre\u2019s approval for extra borrowing by Keralam sparks debate in Assembly over \u2018shift in attitude\u2019 towards State under Congress-led UDF",
-    "Assam Assembly ratifies Delimitation Bills",
-    "Supreme Court refuses to entertain plea challenging HC order restraining screening of Madirapan song",
-    "Beyond Naxalism: winning the peace",
-    "\u2018Makkal Kaavalan\u2019 row: Controversy erupts over censoring Ambedkar\u2019s name in Manikandan\u2019s film",
-    "Never about women; only delimitation",
-    "Bengaluru police stations fall short of POSH Act norms: India Justice Report",
-    "Supreme Court allows Bilkis Bano to be impleaded to contest convicts\u2019 appeal, says victim has to be heard"
+    "In plea to SC, dargah on Thirupparankundram Hill claims CRPF \u2018obstructing\u2019 ceremonies, flouting court\u2019s orders",
+    "Vande Bharat mandatory meal charges: List of 39 trains where it will be implemented",
+    "Inside Delhi\u2019s \u20b91,500-crore secret drug factory: how cartel hid MDMA inside metal pistons to smuggle it to NZ",
+    "Orange alert for heavy snowfall in parts of Himachal on December 10-11",
+    "WhatsApp \u2018digital arrest\u2019 scam: Fraudsters posing as CBI officials dupe Keralam doctor of \u20b91.5 crore",
+    "A day after Keralam passed anti-ragging Bill, police arrest three students in Kannur school assault case",
+    "\u2018Pavilion service\u2019: Surat cops allegedly thrash drug case accused in crackdown",
+    "YSRCP questions Sharmila\u2019s \u2018contradictory\u2019 statements on YSR, Jagan cases",
+    "Government minibuses allowed via landslip-affected Burliar Road",
+    "How is Telangana fighting the Nipah virus outbreak? | Explained"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
