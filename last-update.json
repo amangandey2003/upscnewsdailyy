@@ -1,19 +1,19 @@
 {
-  "date": "08 December 2026",
-  "date_short": "Dec 08",
-  "updated_at": "2026-12-08T16:36:22.794906+05:30",
+  "date": "09 December 2026",
+  "date_short": "Dec 09",
+  "updated_at": "2026-12-09T17:19:26.489686+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "In plea to SC, dargah on Thirupparankundram Hill claims CRPF \u2018obstructing\u2019 ceremonies, flouting court\u2019s orders",
-    "Vande Bharat mandatory meal charges: List of 39 trains where it will be implemented",
-    "Inside Delhi\u2019s \u20b91,500-crore secret drug factory: how cartel hid MDMA inside metal pistons to smuggle it to NZ",
-    "Orange alert for heavy snowfall in parts of Himachal on December 10-11",
-    "WhatsApp \u2018digital arrest\u2019 scam: Fraudsters posing as CBI officials dupe Keralam doctor of \u20b91.5 crore",
-    "A day after Keralam passed anti-ragging Bill, police arrest three students in Kannur school assault case",
-    "\u2018Pavilion service\u2019: Surat cops allegedly thrash drug case accused in crackdown",
-    "YSRCP questions Sharmila\u2019s \u2018contradictory\u2019 statements on YSR, Jagan cases",
-    "Government minibuses allowed via landslip-affected Burliar Road",
-    "How is Telangana fighting the Nipah virus outbreak? | Explained"
+    "Health Ministry mandates registration of facilities that administered stem cell therapy for autism before January 30",
+    "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
+    "Keralam native Rupesh clinches fifth Ironman title",
+    "Gulmarg gondola snag: All tourists safe, services to resume after J&K Cable Corporation submits formal recommendation: Omar",
+    "Annamalai questions outcome of Tamil Nadu CM Vijay\u2019s Norway visit",
+    "Not getting proper medical treatment in jail: Yasin Malik to Delhi High Court",
+    "Parachute stunt from Noida building goes viral, police probe authorisation",
+    "No fresh Nipah case, 30 people test negative: Officials inform Telangana Health Minister",
+    "Supreme Court to hear pleas challenging CAPF Act from January 11",
+    "FCRA Bill JPC to seek extension of tenure; Christian groups, ex-SC judge make presentations"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
