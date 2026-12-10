@@ -1,19 +1,19 @@
 {
-  "date": "09 December 2026",
-  "date_short": "Dec 09",
-  "updated_at": "2026-12-09T17:19:26.489686+05:30",
+  "date": "10 December 2026",
+  "date_short": "Dec 10",
+  "updated_at": "2026-12-10T20:12:07.828222+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Health Ministry mandates registration of facilities that administered stem cell therapy for autism before January 30",
-    "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
-    "Keralam native Rupesh clinches fifth Ironman title",
-    "Gulmarg gondola snag: All tourists safe, services to resume after J&K Cable Corporation submits formal recommendation: Omar",
-    "Annamalai questions outcome of Tamil Nadu CM Vijay\u2019s Norway visit",
-    "Not getting proper medical treatment in jail: Yasin Malik to Delhi High Court",
-    "Parachute stunt from Noida building goes viral, police probe authorisation",
-    "No fresh Nipah case, 30 people test negative: Officials inform Telangana Health Minister",
-    "Supreme Court to hear pleas challenging CAPF Act from January 11",
-    "FCRA Bill JPC to seek extension of tenure; Christian groups, ex-SC judge make presentations"
+    "Two BC hostels equipped with rooftop solar power plants under CSR initiative in Sri Sathya Sai district",
+    "West Bengal Assembly passes resolution changing State\u2019s name to Paschimbanga",
+    "School headmaster in Keralam\u2019s Malappuram under fire over student assault complaint",
+    "Karnataka legislature Winter Session: Shun the trend of smearing black paint, say both ruling and Opposition members ",
+    "Give me six months to bring changes in cooperative sector, says Laxman Savadi while defending amendment Bill ",
+    "Telangana adopts open ended policy for power supply to data centres",
+    "T-Hub, Kheyti unveil programme for agritech startups",
+    "IIM Bangalore launches Centre for Health Economics and Policy",
+    "Karnataka High Court quashes KHB\u2019s action of doubling site price seven years after collecting lower amount for allotment",
+    "Bengaluru: Woman, auto driver held after being found with 116 tablets used as cheap intoxicants; police hunt supplier"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
