@@ -1,19 +1,19 @@
 {
-  "date": "10 December 2026",
-  "date_short": "Dec 10",
-  "updated_at": "2026-12-10T20:12:07.828222+05:30",
+  "date": "11 December 2026",
+  "date_short": "Dec 11",
+  "updated_at": "2026-12-11T21:02:42.252270+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Two BC hostels equipped with rooftop solar power plants under CSR initiative in Sri Sathya Sai district",
-    "West Bengal Assembly passes resolution changing State\u2019s name to Paschimbanga",
-    "School headmaster in Keralam\u2019s Malappuram under fire over student assault complaint",
-    "Karnataka legislature Winter Session: Shun the trend of smearing black paint, say both ruling and Opposition members ",
-    "Give me six months to bring changes in cooperative sector, says Laxman Savadi while defending amendment Bill ",
-    "Telangana adopts open ended policy for power supply to data centres",
-    "T-Hub, Kheyti unveil programme for agritech startups",
-    "IIM Bangalore launches Centre for Health Economics and Policy",
-    "Karnataka High Court quashes KHB\u2019s action of doubling site price seven years after collecting lower amount for allotment",
-    "Bengaluru: Woman, auto driver held after being found with 116 tablets used as cheap intoxicants; police hunt supplier"
+    "Several detained during march seeking Noida DM\u2019s resignation",
+    "Delhi High Court allows Lawrence Bishnoi\u2019s brother to attend father\u2019s funeral virtually from jail",
+    "KSRTC to introduce non-AC bus service from Bengaluru to Gadag",
+    "Keralam CM promises special projects to tap Malampuzha\u2019s tourism potential",
+    "Two migrant workers held with ganja in Choondal; one falls into well while fleeing",
+    "Farmers begin sit-in protest demanding Veeranam water for cultivation ",
+    "Dravidian University V-C pledges all-round development of the institution",
+    "State sanctions \u20b92 crore for Coir Workers\u2019 Welfare Fund, announces wage hike",
+    "RSASTF seizes 10 redsanders logs at Khajipet in Kadapa district",
+    "Andhra Pradesh credits 15th Finance Commission funds to panchayats before sarpanches take oath"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
