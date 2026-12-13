@@ -1,19 +1,19 @@
 {
-  "date": "12 December 2026",
-  "date_short": "Dec 12",
-  "updated_at": "2026-12-12T20:28:31.455868+05:30",
+  "date": "13 December 2026",
+  "date_short": "Dec 13",
+  "updated_at": "2026-12-13T19:12:42.023747+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Vahana Seva offers visual treat to devotees at Tiruchanur",
-    "Congress MLC candidate Sama reaches out to teachers, graduates",
-    "History-sheeter held for hurling petrol bomb in Vellore",
-    "Bandi Sanjay provides 3,000 PPE kits to hospitals in Karimnagar, Jagtial using MPLADS funds",
-    "Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T.",
-    "Sanitation workers deserve attention and access to healthcare: Mayor",
-    "Mountaineer feted on International Mountain Day in Mysuru",
-    "State to take over MG Road widening project in Thrissur",
-    "Activist Daya Bai hospitalised in Aluva",
-    "Vijayawada gears up for 37th edition of book festival from January 1"
+    "Arrangements in place for two-day Nandi Awards ceremony on December 14, 15",
+    "ADGP P. Vijayan vows action on fake Sabarimala virtual queue tickets",
+    "Juvenile among three killed in road accident near Kampli in Ballari district",
+    "CITU calls for united fight against privatisation of Railways",
+    "Three members of inter-State gang arrested for car break-ins in Tumakuru; gold ornaments worth \u20b915 lakh recovered",
+    "Police, MVD yet to take action over reel stunt in CM\u2019s convoy",
+    "Rahul Gandhi calls DMK\u2019s support for delimitation Bill \u2018biggest betrayal\u2019 of Tamils; Stalin hits back",
+    "Lives and sacrifices of leaders who fought for Karnataka unification must reach next generation: Basavalinga Pattaddevaru",
+    "Supreme Court to hear church group\u2019s plea against Madras HC judgment that \u2018borders on hate speech\u2019",
+    "Pawan Kalyan calls for intensified vigil after 75-year-old farmer killed in elephant attack in Kuppam"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
