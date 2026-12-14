@@ -1,19 +1,19 @@
 {
-  "date": "13 December 2026",
-  "date_short": "Dec 13",
-  "updated_at": "2026-12-13T19:12:42.023747+05:30",
+  "date": "14 December 2026",
+  "date_short": "Dec 14",
+  "updated_at": "2026-12-14T20:10:32.596549+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Arrangements in place for two-day Nandi Awards ceremony on December 14, 15",
-    "ADGP P. Vijayan vows action on fake Sabarimala virtual queue tickets",
-    "Juvenile among three killed in road accident near Kampli in Ballari district",
-    "CITU calls for united fight against privatisation of Railways",
-    "Three members of inter-State gang arrested for car break-ins in Tumakuru; gold ornaments worth \u20b915 lakh recovered",
-    "Police, MVD yet to take action over reel stunt in CM\u2019s convoy",
-    "Rahul Gandhi calls DMK\u2019s support for delimitation Bill \u2018biggest betrayal\u2019 of Tamils; Stalin hits back",
-    "Lives and sacrifices of leaders who fought for Karnataka unification must reach next generation: Basavalinga Pattaddevaru",
-    "Supreme Court to hear church group\u2019s plea against Madras HC judgment that \u2018borders on hate speech\u2019",
-    "Pawan Kalyan calls for intensified vigil after 75-year-old farmer killed in elephant attack in Kuppam"
+    "Ongole medico wins first prize in \u2018paper presentation\u2019 category at PHYSICON-2026",
+    "Woman arrested with over 500 grams of MDMA",
+    "Two IndiGo flights between Mysuru and Hyderabad cancelled",
+    "Not possible to give permanent appointment to special educators under current conditions: Minister",
+    "Andhra Pradesh to set up Yoga and Naturopathy Parishad",
+    "Adani Krishnapatnam Port mechanises coal handling operations at North Berth-5",
+    "Nearly 68,000 students visit Khelo India venues in four days",
+    "Bengal mine explosion LIVE | Another 10-14 hours needed for rescue teams to reach affected area, says CM Adhikari",
+    "Mysuru entrepreneurs selected for State-level award",
+    "CISF seizes 408 tonnes of illegally stored coal in Jharkhand"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
