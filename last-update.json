@@ -1,19 +1,19 @@
 {
-  "date": "14 December 2026",
-  "date_short": "Dec 14",
-  "updated_at": "2026-12-14T20:10:32.596549+05:30",
+  "date": "16 December 2026",
+  "date_short": "Dec 16",
+  "updated_at": "2026-12-16T01:14:29.165117+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Ongole medico wins first prize in \u2018paper presentation\u2019 category at PHYSICON-2026",
-    "Woman arrested with over 500 grams of MDMA",
-    "Two IndiGo flights between Mysuru and Hyderabad cancelled",
-    "Not possible to give permanent appointment to special educators under current conditions: Minister",
-    "Andhra Pradesh to set up Yoga and Naturopathy Parishad",
-    "Adani Krishnapatnam Port mechanises coal handling operations at North Berth-5",
-    "Nearly 68,000 students visit Khelo India venues in four days",
-    "Bengal mine explosion LIVE | Another 10-14 hours needed for rescue teams to reach affected area, says CM Adhikari",
-    "Mysuru entrepreneurs selected for State-level award",
-    "CISF seizes 408 tonnes of illegally stored coal in Jharkhand"
+    "Bengal mine explosion LIVE: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
+    "Irrigation Minister wants Devadula works to be speeded up",
+    "121 senior Registration Department officers face disciplinary proceedings; 76 still in service",
+    "Veeramani of \u2018Gem Granites\u2019 had purchased 11.788 kg of gold for investment purposes, Prakash Kanniah tells Madras High Court",
+    "Did you inquire T.N. Finance Minister Marie Wilson in private schools fraud case? Madras High Court asks CCB",
+    "India, U.S. announce \u2018substantial conclusion\u2019 of interim trade deal",
+    "E.V. Velu, his son withdraw FIR quash plea in sand mining case",
+    "IFFK 2026 | \u2018Fjord\u2019 movie review: Cristian Mungiu\u2019s film is dressed up as a balanced take, but clearly takes a side",
+    "Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights",
+    "Climate\u2019s impact on seasonal migration in Maharashtra"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
