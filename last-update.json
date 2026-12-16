@@ -1,19 +1,19 @@
 {
   "date": "16 December 2026",
   "date_short": "Dec 16",
-  "updated_at": "2026-12-16T01:14:29.165117+05:30",
+  "updated_at": "2026-12-16T17:21:02.064805+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Bengal mine explosion LIVE: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
-    "Irrigation Minister wants Devadula works to be speeded up",
-    "121 senior Registration Department officers face disciplinary proceedings; 76 still in service",
-    "Veeramani of \u2018Gem Granites\u2019 had purchased 11.788 kg of gold for investment purposes, Prakash Kanniah tells Madras High Court",
-    "Did you inquire T.N. Finance Minister Marie Wilson in private schools fraud case? Madras High Court asks CCB",
-    "India, U.S. announce \u2018substantial conclusion\u2019 of interim trade deal",
-    "E.V. Velu, his son withdraw FIR quash plea in sand mining case",
-    "IFFK 2026 | \u2018Fjord\u2019 movie review: Cristian Mungiu\u2019s film is dressed up as a balanced take, but clearly takes a side",
-    "Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights",
-    "Climate\u2019s impact on seasonal migration in Maharashtra"
+    "200 SC paddy farmers in Keralam\u2019s Kuttanad get support under AICRIP",
+    "Punjab Congress leader shot dead in Chandigarh",
+    "DMK president Stalin questions NOC given for construction on Tamil Nadu CM Vijay\u2019s property",
+    "Supreme Court seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired",
+    "Students must be prepared for emerging technologies, says educationist Veeraiyan",
+    "Bengal mine explosion LIVE updates: Death toll rises to 18; families allege lack of clarity on rescue operations",
+    "Former Karnataka CM Siddaramaiah demands implementation of caste census",
+    "When Chennai\u2019s Parthasarathy temple was almost demolished",
+    "Why does a Constitution Amendment Bill have a different number from the Act it becomes?",
+    "Telangana Power Dept uses tools to measure agricultural borewell water levels, help farmers select suitable crops"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
