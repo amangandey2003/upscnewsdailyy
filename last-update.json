@@ -1,19 +1,19 @@
 {
-  "date": "16 December 2026",
-  "date_short": "Dec 16",
-  "updated_at": "2026-12-16T17:21:02.064805+05:30",
+  "date": "17 December 2026",
+  "date_short": "Dec 17",
+  "updated_at": "2026-12-17T11:50:19.085267+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "200 SC paddy farmers in Keralam\u2019s Kuttanad get support under AICRIP",
-    "Punjab Congress leader shot dead in Chandigarh",
-    "DMK president Stalin questions NOC given for construction on Tamil Nadu CM Vijay\u2019s property",
-    "Supreme Court seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired",
+    "Integration of direct instruction, review and movement needed while teaching inclusive classroom, says expert",
+    "Stillborn baby dies at Attappady hospital in Keralam",
+    "Health Secretary asks Collectors to bring down 52.2% caesarean rate in Andhra Pradesh",
     "Students must be prepared for emerging technologies, says educationist Veeraiyan",
-    "Bengal mine explosion LIVE updates: Death toll rises to 18; families allege lack of clarity on rescue operations",
-    "Former Karnataka CM Siddaramaiah demands implementation of caste census",
-    "When Chennai\u2019s Parthasarathy temple was almost demolished",
-    "Why does a Constitution Amendment Bill have a different number from the Act it becomes?",
-    "Telangana Power Dept uses tools to measure agricultural borewell water levels, help farmers select suitable crops"
+    "Bengal mine explosion LIVE: Mine manager Rakesh Garai arrested; PM announces ex-gratia of \u20b92 lakh for kin of deceased, \u20b950,000 for injured",
+    "The Hindu Sustainability Dialogues ends with call to make education equitable and accessible",
+    "Lab testing services to be outsourced for master health checks across Tamil Nadu",
+    "IFFK 2026 | \u2018About An Intimate Matter\u2019  is an acutely observed drama on privacy violation",
+    "Keralam CPI(M) leader Mohamed Riyas questions Islamophobia charge levelled by IUML, Jamaat",
+    "Noida protest cases: Allahabad High Court questions evidence against activists, flag police lapses"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
