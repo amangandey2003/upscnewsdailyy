@@ -1,19 +1,19 @@
 {
-  "date": "17 December 2026",
-  "date_short": "Dec 17",
-  "updated_at": "2026-12-17T11:50:19.085267+05:30",
+  "date": "18 December 2026",
+  "date_short": "Dec 18",
+  "updated_at": "2026-12-18T11:13:25.599107+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Integration of direct instruction, review and movement needed while teaching inclusive classroom, says expert",
-    "Stillborn baby dies at Attappady hospital in Keralam",
-    "Health Secretary asks Collectors to bring down 52.2% caesarean rate in Andhra Pradesh",
-    "Students must be prepared for emerging technologies, says educationist Veeraiyan",
-    "Bengal mine explosion LIVE: Mine manager Rakesh Garai arrested; PM announces ex-gratia of \u20b92 lakh for kin of deceased, \u20b950,000 for injured",
-    "The Hindu Sustainability Dialogues ends with call to make education equitable and accessible",
-    "Lab testing services to be outsourced for master health checks across Tamil Nadu",
-    "IFFK 2026 | \u2018About An Intimate Matter\u2019  is an acutely observed drama on privacy violation",
-    "Keralam CPI(M) leader Mohamed Riyas questions Islamophobia charge levelled by IUML, Jamaat",
-    "Noida protest cases: Allahabad High Court questions evidence against activists, flag police lapses"
+    "Tribal panel flags slow progress, lack of electricity in over 800 Eklavya schools in Meghalaya",
+    "Messi visit row: Ex-Keralam Sports Minister Abdurahiman\u00a0calls ED search \u2018wedding gift for daughter\u2019 from CM Satheesan",
+    "Government to explore options to make public spaces in Kozhikode disabled-friendly",
+    "IFFK 2026 | \u2018La Bola Negra\u2019 movie review: Powerful queer drama that pulses with life, poetry and the voices of the silenced across generations",
+    "Avakai Festival in Vijayawada: Cinema, literature and culture take centre stage",
+    "Centre abolishes 32 Fast Track Courts trying rape and POCSO cases in Keralam",
+    "Bengal mine explosion LIVE updates: Death toll rises to 42, PM Modi holds meeting with top officials",
+    "ED raids Punjab AAP leaders' premises",
+    "Nambike Nakshe 2.0: Building plan approvals in Bengaluru to be processed within two hours\u00a0",
+    "Winter session of Parliament: Government lists six new Bills, including stricter anti-doping law"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
