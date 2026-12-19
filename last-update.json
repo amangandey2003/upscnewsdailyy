@@ -1,19 +1,19 @@
 {
-  "date": "18 December 2026",
-  "date_short": "Dec 18",
-  "updated_at": "2026-12-18T11:13:25.599107+05:30",
+  "date": "19 December 2026",
+  "date_short": "Dec 19",
+  "updated_at": "2026-12-19T11:04:07.223598+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Tribal panel flags slow progress, lack of electricity in over 800 Eklavya schools in Meghalaya",
-    "Messi visit row: Ex-Keralam Sports Minister Abdurahiman\u00a0calls ED search \u2018wedding gift for daughter\u2019 from CM Satheesan",
-    "Government to explore options to make public spaces in Kozhikode disabled-friendly",
-    "IFFK 2026 | \u2018La Bola Negra\u2019 movie review: Powerful queer drama that pulses with life, poetry and the voices of the silenced across generations",
-    "Avakai Festival in Vijayawada: Cinema, literature and culture take centre stage",
-    "Centre abolishes 32 Fast Track Courts trying rape and POCSO cases in Keralam",
-    "Bengal mine explosion LIVE updates: Death toll rises to 42, PM Modi holds meeting with top officials",
-    "ED raids Punjab AAP leaders' premises",
-    "Nambike Nakshe 2.0: Building plan approvals in Bengaluru to be processed within two hours\u00a0",
-    "Winter session of Parliament: Government lists six new Bills, including stricter anti-doping law"
+    "CLAT 2027 candidates demand re-test after allegations of answer key errors",
+    "Manusmriti burning: Programme to mark 99th year of historic event in Kalaburagi on December 25",
+    "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
+    "Film producer Ravindhar among three arrested in \u20b98.84-crore Puducherry Dental College cyber fraud",
+    "Human-elephant conflicts have affected 9.9% of Wayanad, says study",
+    "Could bring down J&K government in 10 minutes: BJP; do it today, dares Deputy CM",
+    "Nine-year-old girl killed after being assaulted by drunk man in Gurugram; accused arrested",
+    "Bihar Assembly ethics panel issues 7-day notice to Prashant Kishor over remarks against NDA MLAs",
+    "Delhi feels the chill as mercury dips 2 notches to 6.2 degree Celsius",
+    "BMC bans use of drinking water for construction, vehicle washing and gardening amid water shortage concerns"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
