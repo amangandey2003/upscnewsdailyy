@@ -1,19 +1,19 @@
 {
-  "date": "19 December 2026",
-  "date_short": "Dec 19",
-  "updated_at": "2026-12-19T11:04:07.223598+05:30",
+  "date": "20 December 2026",
+  "date_short": "Dec 20",
+  "updated_at": "2026-12-20T10:58:41.727454+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "CLAT 2027 candidates demand re-test after allegations of answer key errors",
-    "Manusmriti burning: Programme to mark 99th year of historic event in Kalaburagi on December 25",
-    "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
-    "Film producer Ravindhar among three arrested in \u20b98.84-crore Puducherry Dental College cyber fraud",
-    "Human-elephant conflicts have affected 9.9% of Wayanad, says study",
-    "Could bring down J&K government in 10 minutes: BJP; do it today, dares Deputy CM",
-    "Nine-year-old girl killed after being assaulted by drunk man in Gurugram; accused arrested",
-    "Bihar Assembly ethics panel issues 7-day notice to Prashant Kishor over remarks against NDA MLAs",
-    "Delhi feels the chill as mercury dips 2 notches to 6.2 degree Celsius",
-    "BMC bans use of drinking water for construction, vehicle washing and gardening amid water shortage concerns"
+    "Medical equipment irregularities case: Allahabad High Court directs Registrar General to keep BHU enquiry reports in custody",
+    "Why the Judiciary is upset over Abhishek Banerjee\u2019s remarks | Explained",
+    "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
+    "Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia",
+    "When Madras High Court toyed with the idea of having \u2018financial emergency\u2019 declared in Tamil Nadu",
+    "Asansol coal mine blast and rescue: Day-by-day update",
+    "Visakhapatnam civic body unveils 24 sanitation vehicles worth \u20b94.25 crore",
+    "Former Union Minister Srikant Jena calls for convening a special session to frame PESA rules for Odisha",
+    "Interim protection given to waqf land parcels in Secunderabad: Waqf Board",
+    "News In Frames: A mine of misery"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
