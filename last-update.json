@@ -1,19 +1,19 @@
 {
-  "date": "21 December 2026",
-  "date_short": "Dec 21",
-  "updated_at": "2026-12-21T11:30:08.530912+05:30",
+  "date": "22 December 2026",
+  "date_short": "Dec 22",
+  "updated_at": "2026-12-22T12:24:22.392488+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "PM Modi takes a swipe at Opposition, calls them \u2018Naraaz Fufas\u2019 in Winter Session address",
-    "Midthur Tahsildar suspended for dereliction of duty",
-    "Keralam pharmacists call for ICMR research centre to strengthen research",
-    "Lakshadweep cargo row: Administration denies restrictions on uru movement",
-    "BJP National Executive adopts 10 resolutions to take welfare to the last person",
-    "Residents jump from Gurugram high-rise as fire engulfs ILD Greens Society, several feared trapped",
-    "2026 witnessed a seismic change in Tamil Nadu politics",
-    "Demographic fears shared priority of Hindu, Christian nationalists in India, U.S.",
-    "Two fishermen from Nagapattinam go missing mid-sea",
-    "Coach of Mangaluru Junction-CSMT Express derails on Konkan Railway route; no casualty"
+    "M.P. police outpost blast: Arrested man 'planted bomb' at behest of three unknown persons, says ATS",
+    "Mekedatu\u2019s surrounding landscape has recorded tiger presence: NTCA",
+    "Sonia Gandhi voter-list case: Delhi Police submit FIR copy, compliance report to Rouse Avenue court",
+    "Vijay urges Modi to withdraw National Board for Wildlife\u2019s recommendation for Mekedatu project",
+    "Supreme Court gets two new judges, reaches full sanctioned strength of 38",
+    "Chinakuri mine blast: ECL begins process of handing over bodies of six workers to next of kin",
+    "INCOIS identifies better ocean models for predicting cyclone intensification",
+    "Asking questions in Parliament a \u2018crime\u2019: Rahul Gandhi says two of his posers to Govt. \u2018blocked\u2019",
+    "Bihar\u2019s expelled JD(U) MLA granted 10-day fresh time to respond State Assembly Speaker\u2019s queries",
+    "It\u2019s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
