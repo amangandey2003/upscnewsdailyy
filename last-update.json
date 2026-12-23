@@ -1,19 +1,19 @@
 {
-  "date": "22 December 2026",
-  "date_short": "Dec 22",
-  "updated_at": "2026-12-22T12:24:22.392488+05:30",
+  "date": "23 December 2026",
+  "date_short": "Dec 23",
+  "updated_at": "2026-12-23T11:52:59.562170+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "M.P. police outpost blast: Arrested man 'planted bomb' at behest of three unknown persons, says ATS",
-    "Mekedatu\u2019s surrounding landscape has recorded tiger presence: NTCA",
-    "Sonia Gandhi voter-list case: Delhi Police submit FIR copy, compliance report to Rouse Avenue court",
-    "Vijay urges Modi to withdraw National Board for Wildlife\u2019s recommendation for Mekedatu project",
-    "Supreme Court gets two new judges, reaches full sanctioned strength of 38",
-    "Chinakuri mine blast: ECL begins process of handing over bodies of six workers to next of kin",
-    "INCOIS identifies better ocean models for predicting cyclone intensification",
-    "Asking questions in Parliament a \u2018crime\u2019: Rahul Gandhi says two of his posers to Govt. \u2018blocked\u2019",
-    "Bihar\u2019s expelled JD(U) MLA granted 10-day fresh time to respond State Assembly Speaker\u2019s queries",
-    "It\u2019s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills"
+    "Kannada Cinema Roundtable: How was 2026 for Sandalwood?",
+    "MTDC tenders opened to private investors for upgradation of 11 government properties",
+    "Students perform Dhimsa as RTC bus returns to Anakapalli tribal village after a decade",
+    "ED raids premises linked to Punjabi actor-singer Gippy Grewal",
+    "Parliament Winter Session Day 3 LIVE updates: Both Houses begin proceedings, Question Hour under way in Lok Sabha",
+    "Australian national wanted in \u20b9239-crore bank fraud case extradited from Philippines: CBI",
+    "Tackling the India-Myanmar drug trade",
+    "Mohammad Shami, star cricketer, set to join politics",
+    "MVA rift widens as Sanjay Raut warns Congress against \u2018Only Congress\u2019 campaign",
+    "Eight BCCL workers hospitalised due to suffocation after electrical fault in Dhanbad mine"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
