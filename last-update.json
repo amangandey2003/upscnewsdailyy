@@ -1,19 +1,19 @@
 {
-  "date": "23 December 2026",
-  "date_short": "Dec 23",
-  "updated_at": "2026-12-23T11:52:59.562170+05:30",
+  "date": "24 December 2026",
+  "date_short": "Dec 24",
+  "updated_at": "2026-12-24T12:02:17.825715+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Kannada Cinema Roundtable: How was 2026 for Sandalwood?",
-    "MTDC tenders opened to private investors for upgradation of 11 government properties",
-    "Students perform Dhimsa as RTC bus returns to Anakapalli tribal village after a decade",
-    "ED raids premises linked to Punjabi actor-singer Gippy Grewal",
-    "Parliament Winter Session Day 3 LIVE updates: Both Houses begin proceedings, Question Hour under way in Lok Sabha",
-    "Australian national wanted in \u20b9239-crore bank fraud case extradited from Philippines: CBI",
-    "Tackling the India-Myanmar drug trade",
-    "Mohammad Shami, star cricketer, set to join politics",
-    "MVA rift widens as Sanjay Raut warns Congress against \u2018Only Congress\u2019 campaign",
-    "Eight BCCL workers hospitalised due to suffocation after electrical fault in Dhanbad mine"
+    "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha adjourned till noon amid Opposition protests; Question Hour disrupted",
+    "Bharat Taxi launch in Karnataka: No consultations held with State government, BMTC or BMRCL, says Centre",
+    "Balaji Telefilms firing case accused injured in police firing, likely to face fresh FIR",
+    "Sabarimala: Food safety checks stepped up; pilgrims with heart ailments cautioned",
+    "NC moves HC against Lieutenant Governor\u2019s nomination of five MLAs, calls it \u2018colourable exercise of power\u2019",
+    "Faster trains in Keralam hinge on overcoming infra hurdles; Centre moots three pronged strategy",
+    "Media & entertainment sector projected to generate 29.5 lakh direct employment opportunities in FY 2027: Government",
+    "T.N. to challenge HC order on Christian reservation: Minister",
+    "Andhra Pradesh ranks second in India in implementing NQAS at government hospitals",
+    "Bombay High Court permits BMC to process 185 lakh tonnes of waste at Deonar"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
