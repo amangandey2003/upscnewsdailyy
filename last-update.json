@@ -1,19 +1,19 @@
 {
-  "date": "24 December 2026",
-  "date_short": "Dec 24",
-  "updated_at": "2026-12-24T12:02:17.825715+05:30",
+  "date": "25 December 2026",
+  "date_short": "Dec 25",
+  "updated_at": "2026-12-25T12:12:09.038156+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha adjourned till noon amid Opposition protests; Question Hour disrupted",
-    "Bharat Taxi launch in Karnataka: No consultations held with State government, BMTC or BMRCL, says Centre",
-    "Balaji Telefilms firing case accused injured in police firing, likely to face fresh FIR",
-    "Sabarimala: Food safety checks stepped up; pilgrims with heart ailments cautioned",
-    "NC moves HC against Lieutenant Governor\u2019s nomination of five MLAs, calls it \u2018colourable exercise of power\u2019",
-    "Faster trains in Keralam hinge on overcoming infra hurdles; Centre moots three pronged strategy",
-    "Media & entertainment sector projected to generate 29.5 lakh direct employment opportunities in FY 2027: Government",
-    "T.N. to challenge HC order on Christian reservation: Minister",
-    "Andhra Pradesh ranks second in India in implementing NQAS at government hospitals",
-    "Bombay High Court permits BMC to process 185 lakh tonnes of waste at Deonar"
+    "Former BJP MLA, 11 other Hindu activists acquitted in 2006 Muzaffarnagar vandalism case",
+    "Another encounter in West Bengal, Kaliganj accident accused shot dead",
+    "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
+    "Delhi wakes up to foggy Christmas morning, air quality 'very poor'",
+    "Bombay High Court asks lawyers to refrain from seeking pass-overs",
+    "Sashastra Seema Bal played major role in ending Maoism, tackling terrorism in Kashmir: Shah",
+    "CM Vijay\u2019s Porur land does not require NOC at all, asserts Tamil Nadu Housing Board; but how? | Explained",
+    "Anganwadi workers warn of shutdown in Karnataka if demands are not met",
+    "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+    "Rajya Sabha member seeks rehabilitation and protection to pastoralists"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
