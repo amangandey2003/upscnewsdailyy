@@ -1,19 +1,19 @@
 {
-  "date": "25 December 2026",
-  "date_short": "Dec 25",
-  "updated_at": "2026-12-25T12:12:09.038156+05:30",
+  "date": "26 December 2026",
+  "date_short": "Dec 26",
+  "updated_at": "2026-12-26T11:54:59.794091+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Former BJP MLA, 11 other Hindu activists acquitted in 2006 Muzaffarnagar vandalism case",
-    "Another encounter in West Bengal, Kaliganj accident accused shot dead",
-    "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
-    "Delhi wakes up to foggy Christmas morning, air quality 'very poor'",
-    "Bombay High Court asks lawyers to refrain from seeking pass-overs",
-    "Sashastra Seema Bal played major role in ending Maoism, tackling terrorism in Kashmir: Shah",
-    "CM Vijay\u2019s Porur land does not require NOC at all, asserts Tamil Nadu Housing Board; but how? | Explained",
-    "Anganwadi workers warn of shutdown in Karnataka if demands are not met",
-    "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
-    "Rajya Sabha member seeks rehabilitation and protection to pastoralists"
+    "FIR against rehab centre operator, 2 employees for assaulting minor autistic boy in UP's Ballia",
+    "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped",
+    "Gondola services in Gulmarg suspended for second day amid snowfall",
+    "PM pays tributes to Sahibzadas, Mata Gujri on Veer Baal Diwas",
+    "How is the Govt. curbing toll evasion challenge in its multi-lane free flow system? | Explained",
+    "Army jawan stabbed to death following road rage incident in Bihar",
+    "AFT denies bail to IAF officer accused of feigning headache, disobeying orders during Operation Sindoor",
+    "BJP wins 6 wards, leads in 2; Congress bags 2 in Chandigarh Municipal polls",
+    "At least three killed, seven-year-old girl missing after avalanche hits village in Jammu Kashmir\u2019s Bandipora",
+    "Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
