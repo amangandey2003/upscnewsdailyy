@@ -1,19 +1,19 @@
 {
-  "date": "26 December 2026",
-  "date_short": "Dec 26",
-  "updated_at": "2026-12-26T11:54:59.794091+05:30",
+  "date": "27 December 2026",
+  "date_short": "Dec 27",
+  "updated_at": "2026-12-27T11:45:42.279653+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "FIR against rehab centre operator, 2 employees for assaulting minor autistic boy in UP's Ballia",
-    "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped",
-    "Gondola services in Gulmarg suspended for second day amid snowfall",
-    "PM pays tributes to Sahibzadas, Mata Gujri on Veer Baal Diwas",
-    "How is the Govt. curbing toll evasion challenge in its multi-lane free flow system? | Explained",
-    "Army jawan stabbed to death following road rage incident in Bihar",
-    "AFT denies bail to IAF officer accused of feigning headache, disobeying orders during Operation Sindoor",
-    "BJP wins 6 wards, leads in 2; Congress bags 2 in Chandigarh Municipal polls",
-    "At least three killed, seven-year-old girl missing after avalanche hits village in Jammu Kashmir\u2019s Bandipora",
-    "Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police"
+    "NRC should not be rushed, says BJP ally in Manipur",
+    "Nearly 3 kg MDMA seized from Kottakkal in Keralam; Chennai native held",
+    "\u2018One voter, multiple elections\u2019: Congress slams \u2018BJP-ECI collusion\u2019, says Bihar voters listed in U.P. as well",
+    "S.C. Chandrahasan, son of Thanthai Chelva and founder of OfERR, dies at 84",
+    "Delhi High Court and the ordinary citizen: Rulings that shaped everyday lives in 2026",
+    "Delhi records \u2018very poor\u2019 quality with 312 AQI",
+    "Four died, one injured in Belagavi road accident on NH-48",
+    "Bengal mine blast: Rescue operation enters 14th day, 20 still feared trapped",
+    "Srinagar receives nearly 30 cm of snow in a single day, highest in over 10 years",
+    "Pondicherry University to launch five online degrees in January 2027"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
