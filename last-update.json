@@ -1,19 +1,19 @@
 {
-  "date": "28 December 2026",
-  "date_short": "Dec 28",
-  "updated_at": "2026-12-28T12:40:07.704659+05:30",
+  "date": "29 December 2026",
+  "date_short": "Dec 29",
+  "updated_at": "2026-12-29T13:01:05.531908+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "CPI(M) blames Keralam govt for TDB president\u2019s death; Congress terms charges \u2018political bankruptcy\u2019",
-    "2026 \u2014 the year West Bengal turned saffron and Mamata\u2019s trusted lieutenants tore her party asunder",
-    "Vizianagaram to spend \u20b9200 crore on irrigation works under Jala Dhara-Jala Harathi",
-    "PM Modi interacts with Bal Puraskar winners, urges them to learn about Sahibzadas' sacrifice",
-    "Sheikh Hasina enters Petrapole land port, attempting to cross into Bangladesh two years after fleeing to India",
-    "Sheikh Hasina return: India issues advisory to its citizens in Bangladesh",
-    "Tunnel roads, Peripheral Ring Road make headway despite criticism",
-    "Bengaluru\u2019s infrastructure push stuck in a maze of delays",
-    "Saraswat Bank\u2019s digital banking services likely to be restored by Monday evening",
-    "Nadda accuses Opposition of holding Rajya Sabha to ransom after Congress walkout"
+    "K. Jayakumar, former Keralam Chief Secretary and TDB president, cremated with full State honours",
+    "Top 10 Tamil films of 2026: \u2018Dorothy,\u2019 \u2018Baththa,\u2019 \u2018Irandu Vaanam\u2019 and more",
+    "Clashes erupt at\u00a0CITU transport strike\u00a0called\u00a0to protest\u00a0encounter of truck driver",
+    "Winter Session of Parliament Day 6 LIVE updates: Prior notice required under rules before making allegations against any Minister, says Om Birla",
+    "What is the points-based system for road violations proposed by Nitin Gadkari? | Explained",
+    "Bangladesh summons Indian envoy over Hasina's unsuccessful attempt to return home",
+    "India \u2018deeply concerned\u2019 over Cuba strike, calls for restraint",
+    "LPG under-recovery at \u20b9339 per cylinder; OMCs\u2019 accumulated losses top \u20b974,000 crore",
+    "Singur farmers given consent forms for land purchase; signing doesn't bind them to sell: Official",
+    "10 Bhopal Metro pillars to be rebuilt over alignment errors; Congress demands probe"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
