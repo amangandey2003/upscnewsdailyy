@@ -1,19 +1,19 @@
 {
-  "date": "29 December 2026",
-  "date_short": "Dec 29",
-  "updated_at": "2026-12-29T13:01:05.531908+05:30",
+  "date": "30 December 2026",
+  "date_short": "Dec 30",
+  "updated_at": "2026-12-30T12:27:52.914144+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "K. Jayakumar, former Keralam Chief Secretary and TDB president, cremated with full State honours",
-    "Top 10 Tamil films of 2026: \u2018Dorothy,\u2019 \u2018Baththa,\u2019 \u2018Irandu Vaanam\u2019 and more",
-    "Clashes erupt at\u00a0CITU transport strike\u00a0called\u00a0to protest\u00a0encounter of truck driver",
-    "Winter Session of Parliament Day 6 LIVE updates: Prior notice required under rules before making allegations against any Minister, says Om Birla",
-    "What is the points-based system for road violations proposed by Nitin Gadkari? | Explained",
-    "Bangladesh summons Indian envoy over Hasina's unsuccessful attempt to return home",
-    "India \u2018deeply concerned\u2019 over Cuba strike, calls for restraint",
-    "LPG under-recovery at \u20b9339 per cylinder; OMCs\u2019 accumulated losses top \u20b974,000 crore",
-    "Singur farmers given consent forms for land purchase; signing doesn't bind them to sell: Official",
-    "10 Bhopal Metro pillars to be rebuilt over alignment errors; Congress demands probe"
+    "Cracks develop in 20 houses after land subsidence in Jharkhand\u2019s Palamu",
+    "When Fort Kochi\u2019s viral Christmas tree glows blue with more than 200,000 lights",
+    "Keralam 2026, the year in review",
+    "At least 1.12 crore names added to U.P. voter list during claims and objections period: CEO",
+    "Bengaluru 2026, a year in review",
+    "Himachal snowfall: Five missing in Chamba avalanche; 326 roads closed across State",
+    "Karnataka 2026, a year in review",
+    "Floods, fires, building collapses, industrial accidents: Deadly disasters of India in 2026",
+    "RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM\u2019s Special Advisers",
+    "Telangana opposes delimitation by the Centre as CM moves resolution seeking its roll back"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
