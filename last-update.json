@@ -1,19 +1,19 @@
 {
-  "date": "30 December 2026",
-  "date_short": "Dec 30",
-  "updated_at": "2026-12-30T12:27:52.914144+05:30",
+  "date": "31 December 2026",
+  "date_short": "Dec 31",
+  "updated_at": "2026-12-31T12:31:24.087100+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Cracks develop in 20 houses after land subsidence in Jharkhand\u2019s Palamu",
-    "When Fort Kochi\u2019s viral Christmas tree glows blue with more than 200,000 lights",
-    "Keralam 2026, the year in review",
-    "At least 1.12 crore names added to U.P. voter list during claims and objections period: CEO",
-    "Bengaluru 2026, a year in review",
-    "Himachal snowfall: Five missing in Chamba avalanche; 326 roads closed across State",
-    "Karnataka 2026, a year in review",
-    "Floods, fires, building collapses, industrial accidents: Deadly disasters of India in 2026",
-    "RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM\u2019s Special Advisers",
-    "Telangana opposes delimitation by the Centre as CM moves resolution seeking its roll back"
+    "Kanchi seer Vijayendra Saraswati calls for spiritually enriching Godavari Pushkarams",
+    "Serving CEC on delimitation panel has been norm since Independence, say government sources",
+    "Madurai Central Prison riot: Normality returns, cells unlocked in remand blocks",
+    "Madurai Central Prison riots expose TVK-led government\u2019s administrative failure: Nainar Nagenthran",
+    "Fifth Delimitation Commission set up by Goverment \u2018pre-cooked exercise\u2019, says Congress",
+    "Smothered by crushing traffic, Lucknow residents call for adaptive traffic signals and AI sensors",
+    "Year-ender: 2026, a year of supersized Hyderabad and super-bureaucrats",
+    "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
+    "Sabarimala witnesses heavy rush as Makaravilakku season begins; pilgrim dies of cardiac arrest",
+    "16 Indian fishermen from Rameswaram arrested by Sri Lankan Navy"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
