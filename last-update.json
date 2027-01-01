@@ -1,19 +1,19 @@
 {
-  "date": "31 December 2026",
-  "date_short": "Dec 31",
-  "updated_at": "2026-12-31T12:31:24.087100+05:30",
+  "date": "01 January 2027",
+  "date_short": "Jan 01",
+  "updated_at": "2027-01-01T12:55:59.095339+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Kanchi seer Vijayendra Saraswati calls for spiritually enriching Godavari Pushkarams",
-    "Serving CEC on delimitation panel has been norm since Independence, say government sources",
-    "Madurai Central Prison riot: Normality returns, cells unlocked in remand blocks",
-    "Madurai Central Prison riots expose TVK-led government\u2019s administrative failure: Nainar Nagenthran",
-    "Fifth Delimitation Commission set up by Goverment \u2018pre-cooked exercise\u2019, says Congress",
-    "Smothered by crushing traffic, Lucknow residents call for adaptive traffic signals and AI sensors",
-    "Year-ender: 2026, a year of supersized Hyderabad and super-bureaucrats",
-    "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
-    "Sabarimala witnesses heavy rush as Makaravilakku season begins; pilgrim dies of cardiac arrest",
-    "16 Indian fishermen from Rameswaram arrested by Sri Lankan Navy"
+    "Cold weather prevails in Punjab and Haryana; Faridkot reels at 1.2\u00b0C",
+    "Minister for Scheduled Tribes Welfare T. Raghumurthy directs officials to complete electrification for 120 borewells by March 2027",
+    "Why is the government seeking citizens\u2019 inputs on online safety? | Explained",
+    "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life ",
+    "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+    "The worrying lifestyle: Keralam\u2019s NCD challenges continue despite public health efforts",
+    "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
+    "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
+    "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
+    "Vigilance summons CPI(M) leader P.P. Divya in corruption case"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
