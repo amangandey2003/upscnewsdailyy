@@ -1,19 +1,19 @@
 {
-  "date": "01 January 2027",
-  "date_short": "Jan 01",
-  "updated_at": "2027-01-01T12:55:59.095339+05:30",
+  "date": "02 January 2027",
+  "date_short": "Jan 02",
+  "updated_at": "2027-01-02T12:24:43.573785+05:30",
   "hindu_stories_count": 14,
   "top_titles": [
-    "Cold weather prevails in Punjab and Haryana; Faridkot reels at 1.2\u00b0C",
-    "Minister for Scheduled Tribes Welfare T. Raghumurthy directs officials to complete electrification for 120 borewells by March 2027",
-    "Why is the government seeking citizens\u2019 inputs on online safety? | Explained",
-    "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life ",
-    "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
-    "The worrying lifestyle: Keralam\u2019s NCD challenges continue despite public health efforts",
-    "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
-    "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
-    "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
-    "Vigilance summons CPI(M) leader P.P. Divya in corruption case"
+    "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
+    "Telangana IAS transfers Jan 2027 | Major reshuffle; RV Karnan is new MD of Hyderabad Water Board",
+    "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
+    "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+    "Indian-origin nurse stabbed to death at Canadian hospital, patient charged with murder",
+    "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+    "Arunachal Pradesh: ED attaches nearly \u20b937-crore assets in fisheries department fund scam",
+    "What are the mitigation plans for drought-hit States? | Explained",
+    "Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar",
+    "Why is the GI amendment Bill in focus amid EU trade talks | Explained"
   ],
   "status": "auto-update workflow ran",
   "next_step": "Arena agent should run web_search for The Hindu + PIB and rebuild index.html newsData array"
